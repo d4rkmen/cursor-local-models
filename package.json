@@ -2,7 +2,7 @@
   "name": "cursor-local-models",
   "displayName": "Cursor Local Models",
   "description": "For Cursor Private Inference: enrich provider models with catalog capabilities and translate model APIs through a loopback gateway.",
-  "version": "0.7.0",
+  "version": "0.7.1",
   "publisher": "local",
   "license": "MIT",
   "icon": "icon.png",
