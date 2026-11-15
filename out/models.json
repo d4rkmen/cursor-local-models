@@ -2002,6 +2002,27 @@
       "supports_vision": true
     }
   },
+  "kimi/kimi-k3.1-pro": {
+    "name": "Kimi K3.1 Pro",
+    "api_types": [
+      "chat_completions"
+    ],
+    "capabilities": {
+      "context_length": 1048576,
+      "max_output_tokens": 1048576,
+      "input_modalities": [
+        "text",
+        "image"
+      ],
+      "output_modalities": [
+        "text"
+      ],
+      "supports_tool_use": true,
+      "supports_streaming": true,
+      "supports_reasoning": true,
+      "supports_vision": true
+    }
+  },
   "kimi/kimi-k2.7-code-highspeed": {
     "name": "Kimi K2.7 Code Highspeed",
     "api_types": [
@@ -2601,6 +2622,27 @@
   },
   "google/gemini-4-argon": {
     "name": "Gemini 4 Argon",
+    "api_types": [
+      "chat_completions"
+    ],
+    "capabilities": {
+      "context_length": 1048576,
+      "max_output_tokens": 65536,
+      "input_modalities": [
+        "text",
+        "image"
+      ],
+      "output_modalities": [
+        "text"
+      ],
+      "supports_tool_use": true,
+      "supports_streaming": true,
+      "supports_reasoning": true,
+      "supports_vision": true
+    }
+  },
+  "google/gemini-4-carbon": {
+    "name": "Gemini 4 Carbon",
     "api_types": [
       "chat_completions"
     ],
